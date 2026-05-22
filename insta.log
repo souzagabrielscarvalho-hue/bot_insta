@@ -1,0 +1,60 @@
+Acessando o Instagram...
+Aguardando o formul·rio de login...
+Preenchendo credenciais...
+Enviando o formul·rio de login...
+Aguardando o login concluir...
+Tela de continuar como detectada. Confirmando login...
+N„o encontrou bot„o de continuar, seguindo mesmo assim...
+Acessando a publicaÁ„o...
+Iniciando ciclo de 10 envios...
+Envio 1/10
+Aguardando 2 segundos antes de clicar em Postar...
+Traceback (most recent call last):
+  File "C:\repositorio\insta\insta.py", line 164, in <module>
+    sent = send_and_verify(comment_xpath)
+  File "C:\repositorio\insta\insta.py", line 76, in send_and_verify
+    print("\u26a0\ufe0f O chat n„o ficou vazio apÛs envio dentro do tempo limite")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 0-1: character maps to <undefined>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\repositorio\insta\insta.py", line 174, in <module>
+    print(f"\u274c Ocorreu um erro: {e}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuario\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+Acessando o Instagram...
+Aguardando o formul√°rio de login...
+Preenchendo credenciais...
+Enviando o formul√°rio de login...
+Aguardando o login concluir...
+Tela de continuar como detectada. Confirmando login...
+N√£o encontrou bot√£o de continuar, seguindo mesmo assim...
+Acessando a publica√ß√£o...
+‚ùå Ocorreu um erro: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff796c67de5+14895]
+	chromedriver!GetHandleVerifier [0x7ff796c67e50+14900]
+	chromedriver!(No symbol) [0x7ff7969cd396]
+	chromedriver!(No symbol) [0x7ff796a18e76]
+	chromedriver!(No symbol) [0x7ff796a4ff62]
+	chromedriver!(No symbol) [0x7ff796a49d7f]
+	chromedriver!(No symbol) [0x7ff796a49543]
+	chromedriver!(No symbol) [0x7ff796996325]
+	chromedriver!GetHandleVerifier [0x7ff796f7cc49+3296f9]
+	chromedriver!GetHandleVerifier [0x7ff796f77375+323e25]
+	chromedriver!GetHandleVerifier [0x7ff796f9bc82+348732]
+	chromedriver!GetHandleVerifier [0x7ff796c86045+32af5]
+	chromedriver!GetHandleVerifier [0x7ff796c8ecec+3b79c]
+	chromedriver!(No symbol) [0x7ff7969950bc]
+	chromedriver!GetHandleVerifier [0x7ff7970e0b18+48d5c8]
+	KERNEL32!BaseThreadInitThunk [0x7ff8a935e957+17]
+	ntdll!RtlUserThreadStart [0x7ff8aa4a427c+2c]
+
